@@ -48,7 +48,9 @@ cd build
 node encriptar.mjs
 ```
 
-Run this on your own computer, in the `build/` folder. The script asks for the password twice without showing it, then writes `../web/index.html`. Use `--salida path/to/index.html` to write somewhere else. It must be at least 12 characters, for example three words and a number. The password is never saved in any file.
+Run this on your own computer, in the `build/` folder. The script asks for the password twice without showing it, then writes `../web/index.html`. Use `--salida path/to/index.html` to write somewhere else. It must be at least 6 characters, for example a word and two numbers. Upper and lower case count as the same letter, so kids can type it either way. The password is never saved in any file.
+
+Without a computer: the same encryption runs in a private page on Ruben's Claude account ("Clave de la Batalla"). He types the password on his phone, the page encrypts the game there and saves only the encrypted `index.html`, which Claude then commits here. The password never leaves the phone.
 
 After a password change, each iPad asks for the new password once. Players' progress is kept.
 
@@ -60,4 +62,6 @@ GitHub Pages is public: anyone can download `index.html`, but it holds only ciph
 
 ## History
 
-- Dec 7, 2026: folder added (README and `.gitignore`). `index.html` is added by Ruben after he encrypts the game locally with the team password he chose.
+- Dec 7, 2026: folder added (README and `.gitignore`). `index.html` is added after Ruben encrypts the game with the team password he chose, on his phone.
+
+A short, easy password is a light lock: it keeps casual visitors out, but someone determined could guess it offline. That is fine for a practice quiz; use a longer one for anything private.
